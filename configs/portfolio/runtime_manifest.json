@@ -1,0 +1,40 @@
+{
+  "version": "portfolio-v1-runtime-1",
+  "scientific_ancestor": "d352a279fc295a482832b76b092a878714b4a68f",
+  "normalizers": "Saved normalizers are included inside each unmodified checkpoint.pt. F1 scaling arrays are inside model.pt.",
+  "distribution": "Local review bundle only. Repository MIT license included; upstream checkpoint redistribution permission and public asset hosting not independently verified. No publication authorized.",
+  "files": {
+    "checkpoints/fetch_push_fp32_seed0/checkpoint.pt": {
+      "sha256": "07f6244471f87c75b374da3aacd67a31ded3330c737074d1ad38d7081aeb8ef9",
+      "bytes": 6221125
+    },
+    "checkpoints/fetch_push_fp32_seed1/checkpoint.pt": {
+      "sha256": "1f569ab405ed710b17a931fa1c9af44e3cf33f7d5dc7794db1f6a5ea4761aa4f",
+      "bytes": 6221125
+    },
+    "checkpoints/fetch_push_fp32_seed2/checkpoint.pt": {
+      "sha256": "901ab0c01a2a3a4edda10c51090d532c1d006d95cb3ed71497592e47fd8e09e9",
+      "bytes": 6221189
+    },
+    "models/contact_predictor/model.pt": {
+      "sha256": "8a960329371c7b31d81ae2e2dc16998fde75d4b4feeeb59b624900127befe363",
+      "bytes": 305173
+    },
+    "configs/delaychange/g4_heldout.json": {
+      "sha256": "b64a4b4178009fcfb584cdbb7f5d978089004e8db99503bc5af869c053acfc08",
+      "bytes": 1561
+    },
+    "configs/contact/phase_f1_dynamics.json": {
+      "sha256": "e413fd9381d1f9bced5e7ccf152cf114579a3b5b7d47c3bcb1d94afe630aef29",
+      "bytes": 1582
+    },
+    "configs/portfolio/v1.json": {
+      "sha256": "3b09f33338f18f8511526ead55c12a5f3df2b7dee0ac6ed22098c48930b9363a",
+      "bytes": 811
+    },
+    "LICENSE": {
+      "sha256": "b110fe70271778abe193cd28e1f63da35340788168fff08407f43b53f5ece717",
+      "bytes": 1065
+    }
+  }
+}

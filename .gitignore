@@ -32,3 +32,17 @@ wandb/
 MUJOCO_LOG.TXT
 .env
 .env.*
+
+# Local V1 review bundle and installed runtime; manifests remain tracked source files.
+artifacts/portfolio-v1-runtime-*.tar
+artifacts/clean-data/
+artifacts/*/traces.json
+
+# Prepared attachment payloads are local until explicit release approval.
+artifacts/release-candidate/
+
+# Final clean-environment verification scratch; never stage environments/data/caches.
+artifacts/final-verification/
+
+# Source-only release candidate payloads remain local before publication approval.
+artifacts/code-only-candidate/

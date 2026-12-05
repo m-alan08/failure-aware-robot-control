@@ -1,0 +1,14 @@
+{
+  "unchanged_original_raw_files": 42,
+  "original_checkpoints_verified": 6,
+  "existing_lock_package_versions_removed": [],
+  "new_lock_packages": [
+    [
+      "imageio-ffmpeg",
+      "0.8.2"
+    ]
+  ],
+  "publication": "none",
+  "branch": "codex/portfolio-v1",
+  "head": "d352a279fc295a482832b76b092a878714b4a68f"
+}

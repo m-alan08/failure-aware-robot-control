@@ -1,0 +1,18 @@
+{
+  "checked_date": "2026-12-05",
+  "source": "GitHub connected read-only API",
+  "repository": "m-alan08/failure-aware-robot-control",
+  "visibility": "public",
+  "main": "e537d9a13696cdaca8a83ea2e189ed02dce6f9bc",
+  "main_protected": false,
+  "upstream_source_license": "MIT at quantrl-fetch fdb626677cc99cfdc891e52c6d184668057a4dab",
+  "weight_specific_license_found": false,
+  "historical_release_tag": "artifacts-v1",
+  "historical_release_assets": 30,
+  "historical_release_draft": false,
+  "anonymous_binary_download_checked": false,
+  "final_publication_remote_check_date": "2026-12-05",
+  "portfolio_branch_exists": false,
+  "v1_0_0_tag_exists": false,
+  "remote_machine_attempt": "Vercel team project listing returned 403; no authorized cloud VM started"
+}

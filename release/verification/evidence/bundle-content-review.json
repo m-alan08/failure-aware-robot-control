@@ -1,0 +1,56 @@
+[
+  {
+    "name": "checkpoints/fetch_push_fp32_seed0/checkpoint.pt",
+    "bytes": 6221125,
+    "sha256": "07f6244471f87c75b374da3aacd67a31ded3330c737074d1ad38d7081aeb8ef9",
+    "suspicious_serialized_strings": []
+  },
+  {
+    "name": "checkpoints/fetch_push_fp32_seed1/checkpoint.pt",
+    "bytes": 6221125,
+    "sha256": "1f569ab405ed710b17a931fa1c9af44e3cf33f7d5dc7794db1f6a5ea4761aa4f",
+    "suspicious_serialized_strings": []
+  },
+  {
+    "name": "checkpoints/fetch_push_fp32_seed2/checkpoint.pt",
+    "bytes": 6221189,
+    "sha256": "901ab0c01a2a3a4edda10c51090d532c1d006d95cb3ed71497592e47fd8e09e9",
+    "suspicious_serialized_strings": []
+  },
+  {
+    "name": "models/contact_predictor/model.pt",
+    "bytes": 305173,
+    "sha256": "8a960329371c7b31d81ae2e2dc16998fde75d4b4feeeb59b624900127befe363",
+    "suspicious_serialized_strings": []
+  },
+  {
+    "name": "configs/delaychange/g4_heldout.json",
+    "bytes": 1561,
+    "sha256": "b64a4b4178009fcfb584cdbb7f5d978089004e8db99503bc5af869c053acfc08",
+    "suspicious_serialized_strings": []
+  },
+  {
+    "name": "configs/contact/phase_f1_dynamics.json",
+    "bytes": 1582,
+    "sha256": "e413fd9381d1f9bced5e7ccf152cf114579a3b5b7d47c3bcb1d94afe630aef29",
+    "suspicious_serialized_strings": []
+  },
+  {
+    "name": "configs/portfolio/v1.json",
+    "bytes": 811,
+    "sha256": "3b09f33338f18f8511526ead55c12a5f3df2b7dee0ac6ed22098c48930b9363a",
+    "suspicious_serialized_strings": []
+  },
+  {
+    "name": "LICENSE",
+    "bytes": 1065,
+    "sha256": "b110fe70271778abe193cd28e1f63da35340788168fff08407f43b53f5ece717",
+    "suspicious_serialized_strings": []
+  },
+  {
+    "name": "runtime_manifest.json",
+    "bytes": 1719,
+    "sha256": "3831652d5bb9c68b1b0479241a288f5f34b09819ff2c622df2c545dfc5bd1b33",
+    "suspicious_serialized_strings": []
+  }
+]

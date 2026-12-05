@@ -1,0 +1,82 @@
+[
+  {
+    "phase": "heldout_confirmation_e_f1",
+    "test": "H1",
+    "difference_points": 44.920634920634924,
+    "pairs": 6300,
+    "rescued": 3007,
+    "harmed": 177,
+    "raw_sha256": "c2b5f8b798fdb77ac62ddf36567331bb830c6e261e10e7dc14fe530e6bf14c98",
+    "evidence_kind": "archived held-out research; read-only point check"
+  },
+  {
+    "phase": "heldout_confirmation_e_f1",
+    "test": "H2",
+    "difference_points": 9.333333333333334,
+    "pairs": 6300,
+    "rescued": 810,
+    "harmed": 222,
+    "raw_sha256": "c2b5f8b798fdb77ac62ddf36567331bb830c6e261e10e7dc14fe530e6bf14c98",
+    "evidence_kind": "archived held-out research; read-only point check"
+  },
+  {
+    "phase": "heldout_confirmation_e_f1",
+    "test": "H3",
+    "difference_points": 8.682539682539682,
+    "pairs": 6300,
+    "rescued": 763,
+    "harmed": 216,
+    "raw_sha256": "c2b5f8b798fdb77ac62ddf36567331bb830c6e261e10e7dc14fe530e6bf14c98",
+    "evidence_kind": "archived held-out research; read-only point check"
+  },
+  {
+    "phase": "phase_g4_heldout",
+    "test": "P1",
+    "difference_points": 3.4722222222222223,
+    "pairs": 3600,
+    "rescued": 270,
+    "harmed": 145,
+    "raw_sha256": "23e1664ad721ae8fbae3dc43b97797018b1247157bc57796f0c789e20ad305c7",
+    "evidence_kind": "archived held-out research; read-only point check"
+  },
+  {
+    "phase": "phase_g4_heldout",
+    "test": "P2",
+    "difference_points": 0.513888888888889,
+    "pairs": 7200,
+    "rescued": 113,
+    "harmed": 76,
+    "raw_sha256": "23e1664ad721ae8fbae3dc43b97797018b1247157bc57796f0c789e20ad305c7",
+    "evidence_kind": "archived held-out research; read-only point check"
+  },
+  {
+    "phase": "phase_g4_heldout",
+    "test": "P3",
+    "difference_points": 3.166666666666667,
+    "pairs": 3600,
+    "rescued": 258,
+    "harmed": 144,
+    "raw_sha256": "23e1664ad721ae8fbae3dc43b97797018b1247157bc57796f0c789e20ad305c7",
+    "evidence_kind": "archived held-out research; read-only point check"
+  },
+  {
+    "phase": "phase_g4_heldout",
+    "test": "S1",
+    "difference_points": -2.2222222222222223,
+    "pairs": 3600,
+    "rescued": 101,
+    "harmed": 181,
+    "raw_sha256": "23e1664ad721ae8fbae3dc43b97797018b1247157bc57796f0c789e20ad305c7",
+    "evidence_kind": "archived held-out research; read-only point check"
+  },
+  {
+    "phase": "phase_g4_heldout",
+    "test": "S3",
+    "difference_points": 45.04166666666667,
+    "pairs": 7200,
+    "rescued": 3283,
+    "harmed": 40,
+    "raw_sha256": "23e1664ad721ae8fbae3dc43b97797018b1247157bc57796f0c789e20ad305c7",
+    "evidence_kind": "archived held-out research; read-only point check"
+  }
+]
