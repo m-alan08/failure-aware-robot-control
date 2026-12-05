@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import importlib
 import json
 import subprocess
 from pathlib import Path
@@ -16,7 +17,7 @@ import numpy as np
 
 def encoder() -> str:
     try:
-        import imageio_ffmpeg  # type: ignore[import-untyped]
+        imageio_ffmpeg = importlib.import_module("imageio_ffmpeg")
     except ImportError as exc:
         raise RuntimeError("video requires: uv sync --frozen --group video") from exc
     return str(imageio_ffmpeg.get_ffmpeg_exe())
