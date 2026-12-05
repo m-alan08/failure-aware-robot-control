@@ -1,0 +1,46 @@
+{
+  "status": "local review; public redistribution pending owner rights approval",
+  "tag_proposed": "portfolio-v1.0.0",
+  "assets": {
+    "portfolio-v1-runtime-1.tar": {
+      "sha256": "615493c1107a65427f6dc833aef1d1638d31a711fb1d7c658c37e448cabda66b",
+      "bytes": 18984960
+    },
+    "persistent_recovery_final.mp4": {
+      "sha256": "662e2ba5f485ad1270e3fe5250991c24fad9f09b81f0c5a0c55ded3545493e19",
+      "bytes": 538255
+    },
+    "intermittent_limitation_final.mp4": {
+      "sha256": "be510db5f115984490bbf7b756a48024b233dcab4bc9d1d3006007baa2e0cd7a",
+      "bytes": 531891
+    },
+    "persistent_recovery_final.png": {
+      "sha256": "b16386ff527fe62e34b6db4b50c021f71d1608be64ba6deffbb20b59a0047f62",
+      "bytes": 100995
+    },
+    "intermittent_limitation_final.png": {
+      "sha256": "7ec4c6bf39af918df11f1388760a72533d253c8c604cd5a7f7cbd274d4f03818",
+      "bytes": 96961
+    },
+    "runtime_manifest.json": {
+      "sha256": "3831652d5bb9c68b1b0479241a288f5f34b09819ff2c622df2c545dfc5bd1b33",
+      "bytes": 1719
+    },
+    "portfolio_v1_release_report.html": {
+      "sha256": "3f55b91b794b0ab9b301dc603c6991d2d4e3979aec24fe1c60fe9e44d29aa478",
+      "bytes": 31978
+    },
+    "portfolio_v1_release_report.md": {
+      "sha256": "ee8d6aee8ba3d6464386c3a3ba3fdc00d26e35222b702e39ffc146cc42fb6c86",
+      "bytes": 25359
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "d9ee065077d6cf4fd2fc9ff9405d7d0e3d68f98980bd16137c93dc7a30e39acc",
+      "bytes": 2512
+    },
+    "MODEL_WEIGHTS_LICENSE.md": {
+      "sha256": "1d80d8e8772b7aae8a9a79570392843d6da64b0d9dad234e5aa8cc88a2fccfc8",
+      "bytes": 2748
+    }
+  }
+}

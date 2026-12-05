@@ -1,0 +1,316 @@
+{
+  "rule": "Evaluate all 10 development seeds with policy 0 for persistent3 and intermittent4. Persistent: smallest seed with nominal success, disturbed base failure and C success; fallback first seed. Intermittent: smallest seed with nominal/base success and C failure; fallback first seed. Report every candidate; no tuning.",
+  "candidates": [
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690000,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.024505982252980014,
+        "base": 0.15769665255795134,
+        "candidate_c": 0.03496460081992419
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690001,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": false
+      },
+      "final_distances_m": {
+        "nominal": 0.018013688934450454,
+        "base": 0.10166043258151108,
+        "candidate_c": 0.060489911977251155
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690002,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.024798077981456515,
+        "base": 0.21578751686601003,
+        "candidate_c": 0.032907148910188005
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690003,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.021759580960770634,
+        "base": 0.13507724005486837,
+        "candidate_c": 0.009248940844172996
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690004,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.02957108616011556,
+        "base": 0.2025133392865996,
+        "candidate_c": 0.023717929067613032
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690005,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.031890142121110125,
+        "base": 0.031890142121110125,
+        "candidate_c": 0.031890142121110125
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690006,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.022259555979245955,
+        "base": 0.07338213251028165,
+        "candidate_c": 0.024821313368475147
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690007,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.032364395444861534,
+        "base": 0.11209477067280471,
+        "candidate_c": 0.02199939812961154
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690008,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.007000760103777652,
+        "base": 0.20557391109480777,
+        "candidate_c": 0.016546484441281255
+      }
+    },
+    {
+      "condition": "persistent3",
+      "episode_seed": 3690009,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.02592780924612072,
+        "base": 0.15949866726422565,
+        "candidate_c": 0.028270784208576292
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690000,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": false
+      },
+      "final_distances_m": {
+        "nominal": 0.024505982252980014,
+        "base": 0.028901818957489635,
+        "candidate_c": 0.061301194244383385
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690001,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.018013688934450454,
+        "base": 0.018013688934450454,
+        "candidate_c": 0.018013688934450454
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690002,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": false
+      },
+      "final_distances_m": {
+        "nominal": 0.024798077981456515,
+        "base": 0.024545915579653143,
+        "candidate_c": 0.07415854205122509
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690003,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.021759580960770634,
+        "base": 0.014410172386392866,
+        "candidate_c": 0.014410172386392866
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690004,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.02957108616011556,
+        "base": 0.02957108616011556,
+        "candidate_c": 0.02957108616011556
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690005,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.031890142121110125,
+        "base": 0.031890142121110125,
+        "candidate_c": 0.031890142121110125
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690006,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.022259555979245955,
+        "base": 0.02572807183346344,
+        "candidate_c": 0.030923014091159565
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690007,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.032364395444861534,
+        "base": 0.03305710437981011,
+        "candidate_c": 0.020005295185809346
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690008,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": false,
+        "candidate_c": false
+      },
+      "final_distances_m": {
+        "nominal": 0.007000760103777652,
+        "base": 0.059698187719909916,
+        "candidate_c": 0.19193026440690927
+      }
+    },
+    {
+      "condition": "intermittent4",
+      "episode_seed": 3690009,
+      "policy_seed": 0,
+      "outcomes": {
+        "nominal": true,
+        "base": true,
+        "candidate_c": true
+      },
+      "final_distances_m": {
+        "nominal": 0.02592780924612072,
+        "base": 0.023780938067586518,
+        "candidate_c": 0.013142653373326964
+      }
+    }
+  ],
+  "selected": {
+    "persistent3": {
+      "episode_seed": 3690000,
+      "requested_outcome_found": true
+    },
+    "intermittent4": {
+      "episode_seed": 3690000,
+      "requested_outcome_found": true
+    }
+  },
+  "evidence_kind": "development-only visualization selection; no tuning"
+}

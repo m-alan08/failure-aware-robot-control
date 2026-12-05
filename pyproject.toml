@@ -25,6 +25,10 @@ dev = [
 cpu = ["torch==2.14.1"]
 cu126 = ["torch==2.14.1"]
 cu130 = ["torch==2.14.1"]
+video = [
+    "imageio-ffmpeg>=0.8.2",
+    "pillow>=12.3.0",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.0,<0.14.0"]

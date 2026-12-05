@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "engineering development fixtures, not new held-out research",
+  "episode_seeds": [3690000,3690001,3690002,3690003,3690004,3690005,3690006,3690007,3690008,3690009],
+  "policy_seeds": [0,1,2],
+  "conditions": ["nominal","persistent3","noise01","intermittent4"],
+  "modes": ["base","contact","candidate_c"],
+  "perturbation_seed": 20261800,
+  "bootstrap_seed": 20261800,
+  "bootstrap_resamples": 2000,
+  "reference_parity": true,
+  "demo_selection": "Evaluate all 10 development seeds with policy 0 for persistent3 and intermittent4. Persistent: smallest seed with nominal success, disturbed base failure and C success; fallback first seed. Intermittent: smallest seed with nominal/base success and C failure; fallback first seed. Report every candidate; no tuning."
+}

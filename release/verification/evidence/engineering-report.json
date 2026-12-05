@@ -1,0 +1,226 @@
+{
+  "evidence_kind": "engineering development fixtures, not new held-out research",
+  "config_sha256": "3b09f33338f18f8511526ead55c12a5f3df2b7dee0ac6ed22098c48930b9363a",
+  "episodes": 360,
+  "reference_episodes": 360,
+  "reference_parity": true,
+  "contrasts": [
+    {
+      "scope": "all",
+      "contrast": "candidate_c - base",
+      "pairs": 120,
+      "difference_points": 11.666666666666666,
+      "ci95_points": [
+        5.833333333333333,
+        17.5
+      ],
+      "rescued": 24,
+      "harmed": 10
+    },
+    {
+      "scope": "all",
+      "contrast": "contact - base",
+      "pairs": 120,
+      "difference_points": 14.166666666666666,
+      "ci95_points": [
+        7.5,
+        20.833333333333336
+      ],
+      "rescued": 25,
+      "harmed": 8
+    },
+    {
+      "scope": "all",
+      "contrast": "candidate_c - contact",
+      "pairs": 120,
+      "difference_points": -2.5,
+      "ci95_points": [
+        -7.5,
+        2.5
+      ],
+      "rescued": 4,
+      "harmed": 7
+    },
+    {
+      "scope": "intermittent4",
+      "contrast": "candidate_c - base",
+      "pairs": 30,
+      "difference_points": -33.33333333333333,
+      "ci95_points": [
+        -56.666666666666664,
+        -13.333333333333334
+      ],
+      "rescued": 0,
+      "harmed": 10
+    },
+    {
+      "scope": "intermittent4",
+      "contrast": "contact - base",
+      "pairs": 30,
+      "difference_points": -23.333333333333332,
+      "ci95_points": [
+        -40.0,
+        -10.0
+      ],
+      "rescued": 1,
+      "harmed": 8
+    },
+    {
+      "scope": "intermittent4",
+      "contrast": "candidate_c - contact",
+      "pairs": 30,
+      "difference_points": -10.0,
+      "ci95_points": [
+        -30.0,
+        10.0
+      ],
+      "rescued": 4,
+      "harmed": 7
+    },
+    {
+      "scope": "noise01",
+      "contrast": "candidate_c - base",
+      "pairs": 30,
+      "difference_points": 0.0,
+      "ci95_points": [
+        0.0,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 0
+    },
+    {
+      "scope": "noise01",
+      "contrast": "contact - base",
+      "pairs": 30,
+      "difference_points": 0.0,
+      "ci95_points": [
+        0.0,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 0
+    },
+    {
+      "scope": "noise01",
+      "contrast": "candidate_c - contact",
+      "pairs": 30,
+      "difference_points": 0.0,
+      "ci95_points": [
+        0.0,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 0
+    },
+    {
+      "scope": "nominal",
+      "contrast": "candidate_c - base",
+      "pairs": 30,
+      "difference_points": 0.0,
+      "ci95_points": [
+        0.0,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 0
+    },
+    {
+      "scope": "nominal",
+      "contrast": "contact - base",
+      "pairs": 30,
+      "difference_points": 0.0,
+      "ci95_points": [
+        0.0,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 0
+    },
+    {
+      "scope": "nominal",
+      "contrast": "candidate_c - contact",
+      "pairs": 30,
+      "difference_points": 0.0,
+      "ci95_points": [
+        0.0,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 0
+    },
+    {
+      "scope": "persistent3",
+      "contrast": "candidate_c - base",
+      "pairs": 30,
+      "difference_points": 80.0,
+      "ci95_points": [
+        56.666666666666664,
+        100.0
+      ],
+      "rescued": 24,
+      "harmed": 0
+    },
+    {
+      "scope": "persistent3",
+      "contrast": "contact - base",
+      "pairs": 30,
+      "difference_points": 80.0,
+      "ci95_points": [
+        56.666666666666664,
+        100.0
+      ],
+      "rescued": 24,
+      "harmed": 0
+    },
+    {
+      "scope": "persistent3",
+      "contrast": "candidate_c - contact",
+      "pairs": 30,
+      "difference_points": 0.0,
+      "ci95_points": [
+        0.0,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 0
+    }
+  ],
+  "config": {
+    "schema_version": 1,
+    "evidence_kind": "engineering development fixtures, not new held-out research",
+    "episode_seeds": [
+      3690000,
+      3690001,
+      3690002,
+      3690003,
+      3690004,
+      3690005,
+      3690006,
+      3690007,
+      3690008,
+      3690009
+    ],
+    "policy_seeds": [
+      0,
+      1,
+      2
+    ],
+    "conditions": [
+      "nominal",
+      "persistent3",
+      "noise01",
+      "intermittent4"
+    ],
+    "modes": [
+      "base",
+      "contact",
+      "candidate_c"
+    ],
+    "perturbation_seed": 20261800,
+    "bootstrap_seed": 20261800,
+    "bootstrap_resamples": 2000,
+    "reference_parity": true,
+    "demo_selection": "Evaluate all 10 development seeds with policy 0 for persistent3 and intermittent4. Persistent: smallest seed with nominal success, disturbed base failure and C success; fallback first seed. Intermittent: smallest seed with nominal/base success and C failure; fallback first seed. Report every candidate; no tuning."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "allowlisted_files": 57,
+  "secret_pattern_hits": [],
+  "developer_path_hits_in_allowlist": [],
+  "scientific_files_unchanged": 273,
+  "handoff_members_verified": 437,
+  "scope": "bounded static scan; not independent reproduction",
+  "inherited_main_to_base_commits": 25,
+  "inherited_main_to_base_files": 127
+}

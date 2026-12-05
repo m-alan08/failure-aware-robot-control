@@ -1,0 +1,134 @@
+name: portfolio-release-verification
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      runtime_bundle_url:
+        description: Optional authorized HTTPS bundle URL; otherwise use pinned historical assets
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  artifact-backed-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MUJOCO_GL: egl
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - name: Initialize isolated dependency cache
+        run: echo "UV_CACHE_DIR=$RUNNER_TEMP/portfolio-v1-empty-cache" >> "$GITHUB_ENV"
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: false
+      - name: Install headless rendering system libraries
+        run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libgl1-mesa-dri
+      - run: uv sync --frozen --group video
+      - name: Restore exact runtime inputs without publishing them
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUNTIME_BUNDLE_URL: ${{ inputs.runtime_bundle_url }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts/runtime-source artifacts/historical-download
+          if [ -n "$RUNTIME_BUNDLE_URL" ]; then
+            python - <<'PY'
+          import os, urllib.parse, urllib.request
+          url = os.environ['RUNTIME_BUNDLE_URL']
+          if urllib.parse.urlparse(url).scheme != 'https':
+              raise SystemExit('HTTPS bundle URL required')
+          urllib.request.urlretrieve(url, 'artifacts/runtime-review.tar')
+          PY
+          else
+            gh release download artifacts-v1 --repo m-alan08/failure-aware-robot-control \
+              --pattern checkpoints.tar --pattern models.tar --dir artifacts/historical-download
+            python - <<'PY'
+          import hashlib, pathlib, tarfile
+          archives = {
+              'checkpoints.tar': 'cab9e42eaeb8a801f5c9ee93bea1889d9c99495783e708ec6657cff3a26ed757',
+              'models.tar': 'fcfbf9be7292da279bde48692ef9f4cc8c25802c6ca0e1ca73e22ceeb737c549',
+          }
+          required = {f'checkpoints/fetch_push_fp32_seed{s}/checkpoint.pt' for s in range(3)}
+          required.add('models/contact_predictor/model.pt')
+          restored = set()
+          for name, expected in archives.items():
+              path = pathlib.Path('artifacts/historical-download') / name
+              if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+                  raise SystemExit('historical archive hash mismatch: '+name)
+              with tarfile.open(path) as archive:
+                  for member in archive:
+                      if member.name in required:
+                          if not member.isfile() or member.name in restored:
+                              raise SystemExit('invalid/duplicate required archive member')
+                          content = archive.extractfile(member)
+                          if content is None:
+                              raise SystemExit('unreadable runtime member')
+                          target = pathlib.Path('artifacts/runtime-source') / member.name
+                          target.parent.mkdir(parents=True, exist_ok=True)
+                          target.write_bytes(content.read())
+                          restored.add(member.name)
+          if restored != required:
+              raise SystemExit('historical archives lack required runtime inputs')
+          PY
+            uv run --frozen python scripts/portfolio.py --data-dir artifacts/runtime-source \
+              bundle --out artifacts/runtime-review.tar
+          fi
+      - name: Check exact runtime tar and install into fresh data root
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib
+          expected = json.loads(pathlib.Path('release/release-assets.json').read_text())['assets']['portfolio-v1-runtime-1.tar']['sha256']
+          actual = hashlib.sha256(pathlib.Path('artifacts/runtime-review.tar').read_bytes()).hexdigest()
+          if actual != expected:
+              raise SystemExit('runtime bundle SHA-256 mismatch')
+          PY
+          uv run --frozen python scripts/portfolio.py install --bundle artifacts/runtime-review.tar --target artifacts/clean-data
+          uv run --frozen python scripts/portfolio.py --data-dir artifacts/clean-data verify
+      - run: uv run --frozen ruff check .
+      - run: uv run --frozen ruff format --check .
+      - run: uv run --frozen mypy
+      - name: Essential tests must all run and pass
+        run: |
+          uv run --frozen --group video pytest -q -rs --junitxml=artifacts/essential-tests.xml tests/test_portfolio.py -k 'not archive_points'
+          uv run --frozen python scripts/check_portfolio_junit.py artifacts/essential-tests.xml
+      - name: Matched demonstrations and playable video checks (private runner files only)
+        run: |
+          uv run --frozen --group video python scripts/portfolio.py --data-dir artifacts/clean-data demo --condition persistent3 --include-contact --render --out artifacts/ci-persistent
+          uv run --frozen --group video python scripts/portfolio.py render --input artifacts/ci-persistent --out artifacts/ci-persistent.mp4
+          uv run --frozen --group video python scripts/portfolio.py --data-dir artifacts/clean-data demo --condition intermittent4 --include-contact --render --out artifacts/ci-intermittent
+          uv run --frozen --group video python scripts/portfolio.py render --input artifacts/ci-intermittent --out artifacts/ci-intermittent.mp4
+      - run: uv run --frozen python scripts/portfolio.py --data-dir artifacts/clean-data evaluate --out artifacts/ci-evaluation
+      - name: Record actual external environment
+        run: |
+          uv run --frozen python - <<'PY'
+          import json, os, platform, subprocess, sys
+          from pathlib import Path
+          record = {'environment':'GitHub-hosted runner, separate from development Mac',
+                    'os':platform.platform(),'architecture':platform.machine(),'python':sys.version,
+                    'tested_sha':os.environ.get('GITHUB_SHA'),'run_id':os.environ.get('GITHUB_RUN_ID'),
+                    'packages':subprocess.check_output(['uv','pip','freeze'],text=True),
+                    'scope':'engineering verification, not independent replication of research statistics'}
+          Path('artifacts/external-verification.json').write_text(json.dumps(record,indent=2)+'\n')
+          PY
+      - name: Preserve numerical verification evidence; exclude weights and robot footage
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-release-verification
+          if-no-files-found: error
+          path: |
+            artifacts/essential-tests.xml
+            artifacts/external-verification.json
+            artifacts/ci-persistent/summary.json
+            artifacts/ci-intermittent/summary.json
+            artifacts/ci-evaluation/report.json
+            artifacts/ci-evaluation/episodes.csv
+            artifacts/ci-evaluation/rates.csv
+            artifacts/ci-evaluation/per_policy.csv
