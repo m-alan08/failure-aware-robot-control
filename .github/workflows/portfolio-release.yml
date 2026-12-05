@@ -20,9 +20,10 @@ jobs:
     env:
       MUJOCO_GL: egl
       MPLBACKEND: Agg
-      UV_CACHE_DIR: ${{ runner.temp }}/portfolio-v1-empty-cache
     steps:
       - uses: actions/checkout@v4
+      - name: Initialize isolated dependency cache
+        run: echo "UV_CACHE_DIR=$RUNNER_TEMP/portfolio-v1-empty-cache" >> "$GITHUB_ENV"
       - uses: astral-sh/setup-uv@v6
         with:
           enable-cache: false
