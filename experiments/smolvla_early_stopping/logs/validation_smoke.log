@@ -1,0 +1,7 @@
+W1218 23:37:36.542000 20228 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'mps'.
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+2026-12-18T23:39:35 p=500002 full: success=True steps=319 nfe=320 dec=122.2ms enc=323ms shadow=12.14s wall=81.72s rep=0.0e+00
+2026-12-18T23:41:26 p=500002 reduced2: success=True steps=452 nfe=92 dec=25.5ms enc=317ms shadow=16.5s wall=109.99s rep=0.0e+00
+2026-12-18T23:42:58 p=500002 reduced4: success=True steps=380 nfe=152 dec=42.6ms enc=301ms shadow=12.28s wall=90.29s rep=0.0e+00

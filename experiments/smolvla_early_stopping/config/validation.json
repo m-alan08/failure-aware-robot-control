@@ -1,0 +1,36 @@
+{
+  "title": "SmolVLA reduced-step validation and adaptive-compute feasibility, libero_10/0",
+  "written_before": "any episode on placements 510000-510049",
+  "run": {"port": 7460, "suite": "libero_10", "task_id": 0, "noise_seed": 8701},
+  "stages": {
+    "smoke": {"first_placement": 500002, "n_placements": 1, "conditions": ["full", "reduced2", "reduced4"], "out": "results/validation_smoke.jsonl",
+              "purpose": "reuses a pilot placement; checks the new harness and repeats pilot episodes"},
+    "primary": {"first_placement": 510000, "n_placements": 50, "conditions": ["full", "reduced2", "reduced4"], "out": "results/validation_primary.jsonl"},
+    "secondary": {"first_placement": 510000, "n_placements": 50, "conditions": ["trunc4"], "out": "results/validation_secondary.jsonl",
+                  "purpose": "starts only after primary completes; not randomised in time against primary, so its latency is descriptive"}
+  },
+  "analysis": {
+    "primary_outcomes": ["success(reduced2) - success(full)", "success(reduced4) - success(full)"],
+    "test": "exact two-sided McNemar, Holm over the two primary contrasts",
+    "interval": "95% paired Newcombe score interval (method 10); placement bootstrap as a check",
+    "noninferiority_margin_points": 10,
+    "claim_preserved_only_if": "lower 95% bound of the paired difference > -10 points",
+    "power_note": "Phase 6B: changing only the noise seed of the same full-budget policy flips 8-11 of 50 placements. With ~9 discordant pairs the interval half-width is ~12 points, so an observed difference of zero is expected NOT to establish non-inferiority.",
+    "disagreement": "D = mean |action difference| over the 10 executed rows x 7 dims, normalised action units, same observation and same initial noise",
+    "primary_label": "top quartile of D(reduced2, full) on states visited by reduced2; replicated on states visited by full, and for D(reduced4, full)",
+    "signals": "only quantities available after the 2 evaluations of reduced2 (training-free scalars); sign fixed as positive = predicts more disagreement, reported as signed AUC",
+    "trivial_predictors": ["constant (fixed step count), AUC 0.5", "elapsed environment steps"],
+    "auc_interval": "95% bootstrap over placements (clusters), 2000 resamples, seed 8702",
+    "multiplicity": "the best of many signals is optimistic: choose the signal on even placements, evaluate on odd placements, and vice versa",
+    "allocation": "escalate the top q of chunks from reduced2 (2 NFE) to reduced4 (3 more NFE; the t=1 evaluation is shared); compare with random and progress-ranked escalation, the oracle, and uniform reduced3"
+  },
+  "decision_rule": {
+    "GO_requires_all": [
+      "success headroom: a uniform reduced budget loses success versus full with a 95% interval excluding 0",
+      "predictability: cross-fitted signal AUC >= 0.70 with lower bound > 0.60, and AUC minus progress AUC has an interval above 0",
+      "compute headroom: signal-based escalation to a given mean action error saves >= 5% of total (encode + decode) inference latency versus the best uniform reduced-step schedule at that error"
+    ],
+    "uniform_reduced_step": "supported if its non-inferiority bound is met; 'provisional' if the point difference is within 10 points but the bound is not met",
+    "otherwise": "neither"
+  }
+}

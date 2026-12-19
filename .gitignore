@@ -20,7 +20,9 @@ htmlcov/
 # default ~/farc-data). Never commit them here.
 data/
 runs/
-experiments/
+experiments/*
+# Exception: small, tracked study (its raw *.npz diagnostics stay ignored).
+!experiments/smolvla_early_stopping/
 *.pt
 *.pth
 *.ckpt

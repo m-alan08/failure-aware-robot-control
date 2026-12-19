@@ -1,0 +1,1187 @@
+{
+ "n_episodes": 90,
+ "initial_states_matched": true,
+ "frozen_hash_ok_all": true,
+ "tasks": {
+  "libero_10/0": {
+   "conditions": {
+    "full": {
+     "n": 5,
+     "success": 3,
+     "success_rate": 0.6,
+     "nfe_per_chunk": [
+      10
+     ],
+     "decode_ms_chunk": 97.73044554455446,
+     "encode_ms_chunk": 286.4377722772277,
+     "infer_ms_chunk": 384.16821782178215,
+     "decode_ms_chunk_p95": 105.44949999999999,
+     "steps_mean": 401.2,
+     "steps_success_mean": 322.0,
+     "nfe_episode_mean": 404.0,
+     "infer_s_episode_mean": 15.5204,
+     "wall_s_mean": 84.604,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.102,
+     "action_abs_max": 1.0683132410049438,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 382,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 319,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 265,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "trunc8": {
+     "n": 5,
+     "success": 3,
+     "success_rate": 0.6,
+     "nfe_per_chunk": [
+      8
+     ],
+     "decode_ms_chunk": 78.85720588235294,
+     "encode_ms_chunk": 286.09132352941174,
+     "infer_ms_chunk": 364.9485294117647,
+     "decode_ms_chunk_p95": 84.3735,
+     "steps_mean": 405.8,
+     "steps_success_mean": 329.6666666666667,
+     "nfe_episode_mean": 326.4,
+     "infer_s_episode_mean": 14.8898,
+     "wall_s_mean": 83.04599999999999,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.098,
+     "action_abs_max": 1.106842041015625,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 427,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 323,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 239,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "trunc6": {
+     "n": 5,
+     "success": 3,
+     "success_rate": 0.6,
+     "nfe_per_chunk": [
+      6
+     ],
+     "decode_ms_chunk": 60.52858536585365,
+     "encode_ms_chunk": 287.28121951219515,
+     "infer_ms_chunk": 347.80980487804885,
+     "decode_ms_chunk_p95": 64.896,
+     "steps_mean": 406.0,
+     "steps_success_mean": 330.0,
+     "nfe_episode_mean": 246.0,
+     "infer_s_episode_mean": 14.26,
+     "wall_s_mean": 82.58000000000001,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.099,
+     "action_abs_max": 1.108707070350647,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 343,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 395,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 252,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "trunc4": {
+     "n": 5,
+     "success": 3,
+     "success_rate": 0.6,
+     "nfe_per_chunk": [
+      4
+     ],
+     "decode_ms_chunk": 41.91919786096256,
+     "encode_ms_chunk": 283.25721925133683,
+     "infer_ms_chunk": 325.1764171122995,
+     "decode_ms_chunk_p95": 47.05,
+     "steps_mean": 373.2,
+     "steps_success_mean": 275.3333333333333,
+     "nfe_episode_mean": 149.6,
+     "infer_s_episode_mean": 12.161599999999998,
+     "wall_s_mean": 75.624,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.102,
+     "action_abs_max": 1.1983904838562012,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 328,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 249,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 249,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [
+       500001
+      ],
+      "gained": [
+       500003
+      ]
+     }
+    },
+    "trunc2": {
+     "n": 5,
+     "success": 3,
+     "success_rate": 0.6,
+     "nfe_per_chunk": [
+      2
+     ],
+     "decode_ms_chunk": 21.943039215686277,
+     "encode_ms_chunk": 284.86220588235295,
+     "infer_ms_chunk": 306.8052450980392,
+     "decode_ms_chunk_p95": 26.1655,
+     "steps_mean": 406.4,
+     "steps_success_mean": 330.6666666666667,
+     "nfe_episode_mean": 81.6,
+     "infer_s_episode_mean": 12.518,
+     "wall_s_mean": 81.202,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.096,
+     "action_abs_max": 1.1980316638946533,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 496,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 249,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 247,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [
+       500001
+      ],
+      "gained": [
+       500003
+      ]
+     }
+    },
+    "reduced8": {
+     "n": 5,
+     "success": 3,
+     "success_rate": 0.6,
+     "nfe_per_chunk": [
+      8
+     ],
+     "decode_ms_chunk": 80.4489090909091,
+     "encode_ms_chunk": 287.0699090909091,
+     "infer_ms_chunk": 367.5188181818181,
+     "decode_ms_chunk_p95": 101.761,
+     "steps_mean": 437.4,
+     "steps_success_mean": 382.3333333333333,
+     "nfe_episode_mean": 352.0,
+     "infer_s_episode_mean": 16.170800000000003,
+     "wall_s_mean": 88.936,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.098,
+     "action_abs_max": 1.0980695486068726,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 472,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 388,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 287,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "reduced6": {
+     "n": 5,
+     "success": 3,
+     "success_rate": 0.6,
+     "nfe_per_chunk": [
+      6
+     ],
+     "decode_ms_chunk": 59.7835960591133,
+     "encode_ms_chunk": 286.42467980295567,
+     "infer_ms_chunk": 346.20827586206894,
+     "decode_ms_chunk_p95": 63.625,
+     "steps_mean": 403.8,
+     "steps_success_mean": 326.3333333333333,
+     "nfe_episode_mean": 243.6,
+     "infer_s_episode_mean": 14.056000000000001,
+     "wall_s_mean": 81.75,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.097,
+     "action_abs_max": 1.1078423261642456,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 360,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 363,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 256,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "reduced4": {
+     "n": 5,
+     "success": 3,
+     "success_rate": 0.6,
+     "nfe_per_chunk": [
+      4
+     ],
+     "decode_ms_chunk": 41.29945454545455,
+     "encode_ms_chunk": 287.98622727272726,
+     "infer_ms_chunk": 329.28568181818184,
+     "decode_ms_chunk_p95": 46.55599999999999,
+     "steps_mean": 437.4,
+     "steps_success_mean": 382.3333333333333,
+     "nfe_episode_mean": 176.0,
+     "infer_s_episode_mean": 14.4886,
+     "wall_s_mean": 87.182,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.099,
+     "action_abs_max": 1.1127634048461914,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 516,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 380,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 251,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "reduced2": {
+     "n": 5,
+     "success": 2,
+     "success_rate": 0.4,
+     "nfe_per_chunk": [
+      2
+     ],
+     "decode_ms_chunk": 22.38078947368421,
+     "encode_ms_chunk": 288.9262280701754,
+     "infer_ms_chunk": 311.3070175438597,
+     "decode_ms_chunk_p95": 27.346499999999995,
+     "steps_mean": 452.6,
+     "steps_success_mean": 351.5,
+     "nfe_episode_mean": 91.2,
+     "infer_s_episode_mean": 14.195400000000001,
+     "wall_s_mean": 89.184,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.102,
+     "action_abs_max": 1.1206389665603638,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500001,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 452,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": false,
+       "steps": 520,
+       "truncated": true
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 251,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [
+       500001
+      ],
+      "gained": []
+     }
+    }
+   },
+   "full_convergence": {
+    "n_chunks": 202,
+    "hat_to_final_l1_mean": [
+     0.08052,
+     0.07253,
+     0.06634,
+     0.06013,
+     0.05366,
+     0.04695,
+     0.03907,
+     0.03005,
+     0.01784,
+     0.0
+    ],
+    "hat_to_final_l1_p10": [
+     0.04926,
+     0.04317,
+     0.04014,
+     0.03803,
+     0.03471,
+     0.03146,
+     0.02749,
+     0.02219,
+     0.01398,
+     0.0
+    ],
+    "hat_to_final_l1_p90": [
+     0.12291,
+     0.10979,
+     0.0981,
+     0.08747,
+     0.07748,
+     0.06653,
+     0.05188,
+     0.03811,
+     0.02203,
+     0.0
+    ],
+    "nfe_to_within_0.02": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 1,
+     "8": 9,
+     "9": 152,
+     "10": 40
+    },
+    "nfe_to_within_0.05": {
+     "1": 21,
+     "2": 16,
+     "3": 16,
+     "4": 28,
+     "5": 28,
+     "6": 29,
+     "7": 41,
+     "8": 21,
+     "9": 2,
+     "10": 0
+    },
+    "rel_err_after_4_nfe_cv": 0.08697527371886171,
+    "hat4_err_first_third_vs_last_third": [
+     0.04842159701492537,
+     0.0693687462686567
+    ]
+   }
+  },
+  "libero_spatial/3": {
+   "conditions": {
+    "full": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      10
+     ],
+     "decode_ms_chunk": 97.39666666666668,
+     "encode_ms_chunk": 287.80844444444443,
+     "infer_ms_chunk": 385.2051111111111,
+     "decode_ms_chunk_p95": 103.55399999999999,
+     "steps_mean": 85.4,
+     "steps_success_mean": 85.4,
+     "nfe_episode_mean": 90.0,
+     "infer_s_episode_mean": 3.4672000000000005,
+     "wall_s_mean": 27.698,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.25,
+     "action_abs_max": 1.0270941257476807,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 87,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 88,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "trunc8": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      8
+     ],
+     "decode_ms_chunk": 80.71044444444443,
+     "encode_ms_chunk": 300.144,
+     "infer_ms_chunk": 380.8544444444445,
+     "decode_ms_chunk_p95": 87.246,
+     "steps_mean": 85.6,
+     "steps_success_mean": 85.6,
+     "nfe_episode_mean": 72.0,
+     "infer_s_episode_mean": 3.428,
+     "wall_s_mean": 27.662,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.096,
+     "action_abs_max": 1.0463354587554932,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 83,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 87,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 85,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 89,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "trunc6": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      6
+     ],
+     "decode_ms_chunk": 59.88804347826087,
+     "encode_ms_chunk": 298.47695652173917,
+     "infer_ms_chunk": 358.365,
+     "decode_ms_chunk_p95": 62.06,
+     "steps_mean": 85.6,
+     "steps_success_mean": 85.6,
+     "nfe_episode_mean": 55.2,
+     "infer_s_episode_mean": 3.2968,
+     "wall_s_mean": 27.943999999999996,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.098,
+     "action_abs_max": 1.058513879776001,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 83,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 82,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 86,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 85,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 92,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "trunc4": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      4
+     ],
+     "decode_ms_chunk": 42.79333333333334,
+     "encode_ms_chunk": 304.1753333333333,
+     "infer_ms_chunk": 346.96866666666665,
+     "decode_ms_chunk_p95": 50.84599999999998,
+     "steps_mean": 86.0,
+     "steps_success_mean": 86.0,
+     "nfe_episode_mean": 36.0,
+     "infer_s_episode_mean": 3.1228000000000002,
+     "wall_s_mean": 27.913999999999998,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.097,
+     "action_abs_max": 1.0705857276916504,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 85,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 85,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 86,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 86,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 88,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "trunc2": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      2
+     ],
+     "decode_ms_chunk": 21.77173913043478,
+     "encode_ms_chunk": 297.7586956521739,
+     "infer_ms_chunk": 319.53043478260867,
+     "decode_ms_chunk_p95": 25.735,
+     "steps_mean": 87.2,
+     "steps_success_mean": 87.2,
+     "nfe_episode_mean": 18.4,
+     "infer_s_episode_mean": 2.9394,
+     "wall_s_mean": 27.868000000000002,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.232,
+     "action_abs_max": 1.109246850013733,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 86,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 85,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 86,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 95,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "reduced8": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      8
+     ],
+     "decode_ms_chunk": 79.16822222222223,
+     "encode_ms_chunk": 293.1537777777778,
+     "infer_ms_chunk": 372.32200000000006,
+     "decode_ms_chunk_p95": 85.76999999999998,
+     "steps_mean": 85.4,
+     "steps_success_mean": 85.4,
+     "nfe_episode_mean": 72.0,
+     "infer_s_episode_mean": 3.3512,
+     "wall_s_mean": 27.706,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.095,
+     "action_abs_max": 1.0316883325576782,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 87,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 88,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "reduced6": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      6
+     ],
+     "decode_ms_chunk": 61.11173913043478,
+     "encode_ms_chunk": 301.5884782608695,
+     "infer_ms_chunk": 362.7002173913043,
+     "decode_ms_chunk_p95": 64.0575,
+     "steps_mean": 87.0,
+     "steps_success_mean": 87.0,
+     "nfe_episode_mean": 55.2,
+     "infer_s_episode_mean": 3.3370000000000006,
+     "wall_s_mean": 27.814,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.098,
+     "action_abs_max": 1.0730193853378296,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 88,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 87,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 92,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "reduced4": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      4
+     ],
+     "decode_ms_chunk": 41.790000000000006,
+     "encode_ms_chunk": 308.3813333333334,
+     "infer_ms_chunk": 350.1713333333333,
+     "decode_ms_chunk_p95": 46.714,
+     "steps_mean": 85.4,
+     "steps_success_mean": 85.4,
+     "nfe_episode_mean": 36.0,
+     "infer_s_episode_mean": 3.1515999999999997,
+     "wall_s_mean": 27.288,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.095,
+     "action_abs_max": 1.0452669858932495,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 83,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 86,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 90,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    },
+    "reduced2": {
+     "n": 5,
+     "success": 5,
+     "success_rate": 1.0,
+     "nfe_per_chunk": [
+      2
+     ],
+     "decode_ms_chunk": 23.089333333333332,
+     "encode_ms_chunk": 303.3722222222222,
+     "infer_ms_chunk": 326.46155555555555,
+     "decode_ms_chunk_p95": 31.35799999999999,
+     "steps_mean": 85.2,
+     "steps_success_mean": 85.2,
+     "nfe_episode_mean": 18.0,
+     "infer_s_episode_mean": 2.9381999999999997,
+     "wall_s_mean": 27.086000000000002,
+     "peak_mps_driver_gb": 1.518,
+     "peak_mps_current_gb": 1.219,
+     "host_rss_gb": 0.093,
+     "action_abs_max": 1.059913992881775,
+     "per_episode": [
+      {
+       "placement": 500000,
+       "success": true,
+       "steps": 84,
+       "truncated": false
+      },
+      {
+       "placement": 500001,
+       "success": true,
+       "steps": 83,
+       "truncated": false
+      },
+      {
+       "placement": 500002,
+       "success": true,
+       "steps": 87,
+       "truncated": false
+      },
+      {
+       "placement": 500003,
+       "success": true,
+       "steps": 85,
+       "truncated": false
+      },
+      {
+       "placement": 500004,
+       "success": true,
+       "steps": 87,
+       "truncated": false
+      }
+     ],
+     "vs_full": {
+      "lost": [],
+      "gained": []
+     }
+    }
+   },
+   "full_convergence": {
+    "n_chunks": 45,
+    "hat_to_final_l1_mean": [
+     0.07392,
+     0.06546,
+     0.06042,
+     0.05532,
+     0.05029,
+     0.04491,
+     0.03848,
+     0.02996,
+     0.01734,
+     0.0
+    ],
+    "hat_to_final_l1_p10": [
+     0.05722,
+     0.05032,
+     0.04501,
+     0.04049,
+     0.03818,
+     0.0344,
+     0.03025,
+     0.02467,
+     0.0145,
+     0.0
+    ],
+    "hat_to_final_l1_p90": [
+     0.09685,
+     0.08289,
+     0.07636,
+     0.06893,
+     0.06162,
+     0.05676,
+     0.04856,
+     0.03606,
+     0.02058,
+     0.0
+    ],
+    "nfe_to_within_0.02": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0,
+     "8": 0,
+     "9": 39,
+     "10": 6
+    },
+    "nfe_to_within_0.05": {
+     "1": 1,
+     "2": 3,
+     "3": 7,
+     "4": 6,
+     "5": 7,
+     "6": 7,
+     "7": 10,
+     "8": 4,
+     "9": 0,
+     "10": 0
+    },
+    "rel_err_after_4_nfe_cv": 0.09265606116601569,
+    "hat4_err_first_third_vs_last_third": [
+     0.05954033333333333,
+     0.050012466666666665
+    ]
+   }
+  }
+ }
+}

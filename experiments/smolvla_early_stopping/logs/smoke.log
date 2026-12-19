@@ -1,0 +1,33 @@
+W1216 06:24:08.891000 39465 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'mps'.
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+[w0] model loaded, weight sha 9a9f6413e42c, base hash 915fcf8ab7ac
+[w0] self-check: {"full_vs_stock_maxabs": 0.0, "trunc2_nfe": 2, "trunc2_vs_full_exec_l1": 0.08449088037014008, "trunc2_valid": true, "trunc2_equals_full_hat2": 0.0, "reduced2_nfe": 2, "reduced2_vs_full_exec_l1": 0.04951256513595581, "reduced2_valid": true, "trunc4_nfe": 4, "trunc4_vs_full_exec_l1": 0.06696305423974991, "trunc4_valid": true, "trunc4_equals_full_hat4": 0.0, "reduced4_nfe": 4, "reduced4_vs_full_exec_l1": 0.021935908123850822, "reduced4_valid": true, "trunc6_nfe": 6, "trunc6_vs_full_exec_l1": 0.048729874193668365, "trunc6_valid": true, "trunc6_equals_full_hat6": 0.0, "reduced6_nfe": 6, "reduced6_vs_full_exec_l1": 0.010596365667879581, "reduced6_valid": true, "trunc8_nfe": 8, "trunc8_vs_full_exec_l1": 0.02723996713757515, "trunc8_valid": true, "trunc8_equals_full_hat8": 0.0, "reduced8_nfe": 8, "reduced8_vs_full_exec_l1": 0.004427230451256037, "reduced8_valid": true, "full_hat_to_final_l1": [0.09947, 0.084491, 0.074928, 0.066963, 0.057498, 0.04873, 0.038669, 0.02724, 0.014535, 0.0], "ok": true, "port": 7460, "time": "2026-12-16T06:24:45"}
+[w0] libero_spatial/3 p=590000 full: success=True steps=80 nfe=80 dec=98.08ms enc=321.21ms wall=26.23s peak=1.516GB
+[w0] libero_spatial/3 p=590000 trunc2: success=True steps=81 nfe=18 dec=22.69ms enc=306.05ms wall=26.36s peak=1.518GB
+[w0] libero_spatial/3 p=590000 trunc4: success=True steps=80 nfe=32 dec=46.09ms enc=306.12ms wall=26.51s peak=1.518GB
+[w0] libero_spatial/3 p=590000 trunc6: success=True steps=81 nfe=54 dec=60.5ms enc=292.62ms wall=26.36s peak=1.518GB
+[w0] libero_spatial/3 p=590000 trunc8: success=True steps=82 nfe=72 dec=82.8ms enc=284.1ms wall=26.72s peak=1.516GB
+[w0] libero_spatial/3 p=590000 reduced2: success=True steps=81 nfe=18 dec=22.09ms enc=287.39ms wall=25.89s peak=1.516GB
+[w0] libero_spatial/3 p=590000 reduced4: success=True steps=80 nfe=32 dec=41.82ms enc=316.19ms wall=26.65s peak=1.516GB
+[w0] libero_spatial/3 p=590000 reduced6: success=True steps=80 nfe=48 dec=61.54ms enc=350.46ms wall=26.52s peak=1.518GB
+[w0] libero_spatial/3 p=590000 reduced8: success=True steps=82 nfe=72 dec=80.71ms enc=315.86ms wall=27.1s peak=1.516GB
+      295.56 real        34.87 user        13.64 sys
+          1831993344  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              756787  page reclaims
+               69690  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 768  messages sent
+               19413  messages received
+                   0  signals received
+                5593  voluntary context switches
+              151065  involuntary context switches
+        287847568837  instructions retired
+        110082946947  cycles elapsed
+          3127102008  peak memory footprint
