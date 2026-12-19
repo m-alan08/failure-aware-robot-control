@@ -86,27 +86,55 @@ Encoding takes about 289 ms per chunk: 75% of full-budget inference and 87% with
 
 ## 5. Artifacts
 
-**Branch:** `claude/smolvla-early-stopping-research-e6998a`, local only, based on `fd3a149`.
+**Branch:** `claude/smolvla-early-stopping-research-e6998a`, based on `fd3a149` and not merged into `main`.
 
 | Commit | Contents |
 |---|---|
 | `b516df6` | Pilot, locked protocol, validation runner, `.gitignore` exception |
 | `ce9c38e` | Validation results, analysis, figures, report |
-| The commit that adds this file | Handoff, public summary, freeze manifest and verifier |
+| `f8b11cd` | Handoff, public summary, freeze manifest and verifier |
+| The commit after it | Backup and restoration instructions, refreshed manifest |
 
 ### Local-only dependencies
 
 | Dependency | Location | Needed for |
 |---|---|---|
-| Raw diagnostics: 203 `.npz` files, 549 MB | `raw_diagnostics/{smoke,primary,secondary}/` in this worktree | Rerunning `analyze_validation.py` |
+| Raw diagnostics: 203 `.npz` files, 549 MB | `raw_diagnostics/{smoke,primary,secondary}/` in this worktree, with a backup (see below) | Rerunning `analyze_validation.py` |
 | Python environment | `~/.venvs/fcvla-phase2-rebuilt` (pinned in `config/requirements.lock.txt`) | Running any script |
 | Checkpoint, LeRobot source and Phase 6B code | `~/Documents/failure-conditioned-vla/research/` (untracked in that repository's git) | Rerunning episodes |
 | Simulator | Container `fcvla-6b-a` (stopped), image `fcvla-libero-osmesa:arm64` | Rerunning episodes |
 
-- **The raw diagnostics have no known backup, and deleting this worktree would delete them.** Copy them elsewhere first.
-- `validation_*.jsonl` records a hash for each raw file. All 203 currently match.
+- `validation_*.jsonl` records a hash for each raw file. All 203 match, in the worktree and in the backup.
 - Without them, the report's success statistics can still be recomputed, and the figures redrawn from `results/validation_summary.json`. Per-chunk values are in `results/chunk_diagnostics.csv`.
 - `*.npz` is ignored by git, so `git status` does not mention these files.
+
+### Raw diagnostics backup
+
+**Location:** `~/farc-data/experiments/smolvla_early_stopping/`, under this project's data directory (`$FARC_DATA_DIR`, default `~/farc-data`).
+
+- `raw_diagnostics/` has the same layout as the original, and its files are read-only.
+- `SHA256SUMS` lists a checksum for each of the 203 files.
+- **This copy is on the same Mac and disk.** It survives deleting the worktree, but not a disk failure or losing the machine. Copy the folder to an external drive or private cloud storage to cover that.
+
+To restore, run these from this directory in a fresh checkout. First check the backup:
+
+```bash
+(cd ~/farc-data/experiments/smolvla_early_stopping/raw_diagnostics && shasum -a 256 -c ../SHA256SUMS | grep -v ': OK$' || echo "all files OK")
+```
+
+Then copy it into place:
+
+```bash
+cp -R ~/farc-data/experiments/smolvla_early_stopping/raw_diagnostics .
+```
+
+Then check it against the hashes in the repository. The last line should report 203 matching files and 0 absent:
+
+```bash
+~/.venvs/fcvla-phase2-rebuilt/bin/python verify_freeze.py
+```
+
+After that, `analyze_validation.py` and `plot_validation.py` regenerate the results and figures. They need only Python, numpy and matplotlib. Rerunning episodes also needs the other dependencies in the table above, which this backup does not include.
 
 ### Changes outside this repository
 
