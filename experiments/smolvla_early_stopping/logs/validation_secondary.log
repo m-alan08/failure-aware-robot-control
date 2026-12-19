@@ -1,0 +1,54 @@
+W1219 03:45:32.593000 32565 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'mps'.
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+2026-12-19T03:48:02 p=510000 trunc4: success=False steps=520 nfe=208 dec=42.3ms enc=279ms shadow=16.45s wall=119.49s rep=0.0e+00
+2026-12-19T03:50:04 p=510001 trunc4: success=False steps=520 nfe=208 dec=42.5ms enc=285ms shadow=16.33s wall=120.67s rep=0.0e+00
+2026-12-19T03:51:08 p=510002 trunc4: success=True steps=255 nfe=104 dec=42.2ms enc=288ms shadow=8.2s wall=62.58s rep=0.0e+00
+2026-12-19T03:52:10 p=510003 trunc4: success=True steps=248 nfe=100 dec=42.1ms enc=298ms shadow=8.02s wall=61.29s rep=0.0e+00
+2026-12-19T03:54:07 p=510004 trunc4: success=False steps=520 nfe=208 dec=42.6ms enc=283ms shadow=16.31s wall=115.34s rep=0.0e+00
+2026-12-19T03:55:09 p=510005 trunc4: success=True steps=250 nfe=100 dec=41.2ms enc=285ms shadow=7.86s wall=61.23s rep=0.0e+00
+2026-12-19T03:57:09 p=510006 trunc4: success=False steps=520 nfe=208 dec=42.8ms enc=282ms shadow=16.27s wall=118.05s rep=0.0e+00
+2026-12-19T03:59:06 p=510007 trunc4: success=False steps=520 nfe=208 dec=41.7ms enc=286ms shadow=16.41s wall=116.39s rep=0.0e+00
+2026-12-19T04:01:03 p=510008 trunc4: success=False steps=520 nfe=208 dec=42.4ms enc=281ms shadow=16.31s wall=115.32s rep=0.0e+00
+2026-12-19T04:03:02 p=510009 trunc4: success=False steps=520 nfe=208 dec=42.0ms enc=285ms shadow=16.3s wall=118.04s rep=0.0e+00
+2026-12-19T04:04:19 p=510010 trunc4: success=True steps=313 nfe=128 dec=42.2ms enc=282ms shadow=10.07s wall=75.8s rep=0.0e+00
+2026-12-19T04:05:26 p=510011 trunc4: success=True steps=264 nfe=108 dec=40.9ms enc=310ms shadow=8.97s wall=65.05s rep=0.0e+00
+2026-12-19T04:07:21 p=510012 trunc4: success=False steps=520 nfe=208 dec=41.7ms enc=289ms shadow=16.44s wall=114.33s rep=0.0e+00
+2026-12-19T04:09:05 p=510013 trunc4: success=True steps=432 nfe=176 dec=41.2ms enc=308ms shadow=14.75s wall=102.66s rep=0.0e+00
+2026-12-19T04:10:09 p=510014 trunc4: success=True steps=254 nfe=104 dec=41.9ms enc=308ms shadow=8.71s wall=62.72s rep=0.0e+00
+2026-12-19T04:12:11 p=510015 trunc4: success=False steps=520 nfe=208 dec=40.4ms enc=297ms shadow=16.8s wall=120.41s rep=0.0e+00
+2026-12-19T04:13:11 p=510016 trunc4: success=True steps=239 nfe=96 dec=40.4ms enc=295ms shadow=7.68s wall=58.51s rep=0.0e+00
+2026-12-19T04:14:14 p=510017 trunc4: success=True steps=253 nfe=104 dec=41.3ms enc=307ms shadow=8.4s wall=61.9s rep=0.0e+00
+2026-12-19T04:15:33 p=510018 trunc4: success=True steps=321 nfe=132 dec=41.6ms enc=292ms shadow=10.37s wall=77.98s rep=0.0e+00
+2026-12-19T04:16:38 p=510019 trunc4: success=True steps=260 nfe=104 dec=42.8ms enc=298ms shadow=8.26s wall=63.96s rep=0.0e+00
+2026-12-19T04:17:42 p=510020 trunc4: success=True steps=254 nfe=104 dec=41.2ms enc=288ms shadow=8.12s wall=62.8s rep=0.0e+00
+2026-12-19T04:19:00 p=510021 trunc4: success=True steps=319 nfe=128 dec=42.9ms enc=284ms shadow=10.06s wall=76.76s rep=0.0e+00
+2026-12-19T04:21:02 p=510022 trunc4: success=False steps=520 nfe=208 dec=41.5ms enc=284ms shadow=16.24s wall=120.11s rep=0.0e+00
+2026-12-19T04:22:59 p=510023 trunc4: success=False steps=520 nfe=208 dec=41.4ms enc=283ms shadow=16.33s wall=116.38s rep=0.0e+00
+2026-12-19T04:24:56 p=510024 trunc4: success=False steps=520 nfe=208 dec=41.4ms enc=287ms shadow=16.36s wall=115.24s rep=0.0e+00
+2026-12-19T04:25:57 p=510025 trunc4: success=True steps=244 nfe=100 dec=41.3ms enc=296ms shadow=7.83s wall=60.23s rep=0.0e+00
+2026-12-19T04:27:18 p=510026 trunc4: success=True steps=330 nfe=132 dec=41.4ms enc=292ms shadow=10.38s wall=79.25s rep=0.0e+00
+2026-12-19T04:28:21 p=510027 trunc4: success=True steps=251 nfe=104 dec=42.3ms enc=290ms shadow=8.19s wall=61.87s rep=0.0e+00
+2026-12-19T04:29:28 p=510028 trunc4: success=True steps=268 nfe=108 dec=42.4ms enc=288ms shadow=8.48s wall=65.62s rep=0.0e+00
+2026-12-19T04:30:34 p=510029 trunc4: success=True steps=268 nfe=108 dec=41.5ms enc=294ms shadow=8.41s wall=64.68s rep=0.0e+00
+2026-12-19T04:32:33 p=510030 trunc4: success=False steps=520 nfe=208 dec=41.9ms enc=290ms shadow=16.36s wall=117.63s rep=0.0e+00
+2026-12-19T04:33:40 p=510031 trunc4: success=True steps=265 nfe=108 dec=42.7ms enc=294ms shadow=8.49s wall=65.61s rep=0.0e+00
+2026-12-19T04:34:46 p=510032 trunc4: success=True steps=262 nfe=108 dec=42.1ms enc=292ms shadow=8.49s wall=64.38s rep=0.0e+00
+2026-12-19T04:36:44 p=510033 trunc4: success=False steps=520 nfe=208 dec=43.1ms enc=299ms shadow=17.46s wall=117.14s rep=0.0e+00
+2026-12-19T04:37:48 p=510034 trunc4: success=True steps=254 nfe=104 dec=41.5ms enc=302ms shadow=8.47s wall=62.58s rep=0.0e+00
+2026-12-19T04:39:08 p=510035 trunc4: success=True steps=325 nfe=132 dec=42.2ms enc=293ms shadow=10.4s wall=78.79s rep=0.0e+00
+2026-12-19T04:40:14 p=510036 trunc4: success=True steps=267 nfe=108 dec=42.1ms enc=283ms shadow=8.43s wall=64.65s rep=0.0e+00
+2026-12-19T04:41:47 p=510037 trunc4: success=True steps=389 nfe=156 dec=41.5ms enc=283ms shadow=12.25s wall=92.04s rep=0.0e+00
+2026-12-19T04:43:49 p=510038 trunc4: success=False steps=520 nfe=208 dec=42.0ms enc=286ms shadow=16.33s wall=119.97s rep=0.0e+00
+2026-12-19T04:45:05 p=510039 trunc4: success=True steps=313 nfe=128 dec=41.9ms enc=288ms shadow=10.0s wall=75.11s rep=0.0e+00
+2026-12-19T04:46:27 p=510040 trunc4: success=True steps=339 nfe=136 dec=41.4ms enc=288ms shadow=10.66s wall=81.12s rep=0.0e+00
+2026-12-19T04:48:13 p=510041 trunc4: success=True steps=443 nfe=180 dec=41.8ms enc=285ms shadow=14.05s wall=104.67s rep=0.0e+00
+2026-12-19T04:49:27 p=510042 trunc4: success=True steps=300 nfe=120 dec=41.5ms enc=286ms shadow=9.43s wall=72.01s rep=0.0e+00
+2026-12-19T04:51:25 p=510043 trunc4: success=False steps=520 nfe=208 dec=42.0ms enc=285ms shadow=16.45s wall=116.71s rep=0.0e+00
+2026-12-19T04:52:33 p=510044 trunc4: success=True steps=272 nfe=112 dec=41.2ms enc=291ms shadow=8.9s wall=66.81s rep=0.0e+00
+2026-12-19T04:54:30 p=510045 trunc4: success=False steps=520 nfe=208 dec=41.5ms enc=290ms shadow=16.39s wall=115.72s rep=0.0e+00
+2026-12-19T04:56:31 p=510046 trunc4: success=False steps=520 nfe=208 dec=42.1ms enc=287ms shadow=16.26s wall=119.69s rep=0.0e+00
+2026-12-19T04:58:30 p=510047 trunc4: success=False steps=520 nfe=208 dec=41.5ms enc=291ms shadow=16.32s wall=117.51s rep=0.0e+00
+2026-12-19T04:59:47 p=510048 trunc4: success=True steps=312 nfe=128 dec=41.8ms enc=292ms shadow=10.07s wall=76.01s rep=0.0e+00
+2026-12-19T05:00:53 p=510049 trunc4: success=True steps=264 nfe=108 dec=41.6ms enc=294ms shadow=8.5s wall=64.85s rep=0.0e+00
